@@ -6,7 +6,7 @@ Desenvolvedora Full Stack em São Paulo. Construo da interface à API e ao banco
 
 - **VIOLET**: e-commerce full stack com login JWT, carrinho persistente e checkout validado no servidor. [Demo](https://violet-henna.vercel.app/) · [Código](https://github.com/marinsnanadev/ecommerce)
 - **LiveDesk**: chat de suporte em tempo real com WebSockets, presença e histórico persistido. [Código](https://github.com/marinsnanadev/livedesk)
-- **Games Dashboard**: dashboard com insights gerados por IA a partir de dados de jogos. [Demo](https://games-dashboard-self.vercel.app/) · [Código](https://github.com/marinsnanadev/games-dashboard)
+- **Games Dashboard**: dashboard com insights gerados por IA a partir de dados de jogos. · [Código](https://github.com/marinsnanadev/games-dashboard)
 
 Portfólio: [marinsnanadev.github.io](https://marinsnanadev.github.io)
 
